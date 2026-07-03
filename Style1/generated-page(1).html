@@ -1,0 +1,188 @@
+<html lang="en" class="scroll-smooth"><head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>isolating.ai — A place to let go</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://code.iconify.design/iconify-icon/1.0.7/iconify-icon.min.js"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500&amp;family=Playfair+Display:ital,wght@0,400;0,500;1,400&amp;display=swap" rel="stylesheet">
+    <style>
+      .noise-bg {
+          position: fixed;
+          top: 0; left: 0; width: 100vw; height: 100vh;
+          pointer-events: none;
+          z-index: 50;
+          opacity: 0.025;
+          background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noiseFilter'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noiseFilter)'/%3E%3C/svg%3E");
+      }
+    </style>
+  </head>
+  <body class="bg-[#0a0b0e] text-gray-300 font-['Inter',sans-serif] antialiased selection:bg-[#c79a5e]/20 selection:text-[#c79a5e] relative min-h-screen flex flex-col">
+    <!-- Ambient Noise Overlay -->
+    <div class="noise-bg"></div>
+
+    <!-- Ambient Slow Drifting Light -->
+    <div class="fixed inset-0 pointer-events-none z-0 overflow-hidden">
+      <div class="absolute top-[-10%] left-[-10%] w-[60vw] h-[60vw] rounded-full bg-[#c79a5e]/[0.015] blur-[100px] animate-pulse" style="animation-duration: 8s;"></div>
+      <div class="absolute bottom-[-20%] right-[-10%] w-[70vw] h-[70vw] rounded-full bg-[#c79a5e]/[0.01] blur-[120px] animate-pulse" style="animation-duration: 12s; animation-delay: 2s;"></div>
+    </div>
+
+    <!-- Main Content Wrapper -->
+    <main class="relative z-10 flex-grow">
+      <!-- 1. Hero Section -->
+      <section class="min-h-screen flex flex-col justify-center items-center px-6 pt-20 pb-32">
+        <div class="max-w-4xl mx-auto text-center w-full flex flex-col items-center">
+          <h1 class="font-['Playfair_Display',serif] text-4xl sm:text-5xl md:text-6xl text-gray-100 tracking-tight font-medium mb-8 leading-tight scroll-reveal opacity-0 translate-y-6 transition-all duration-[1200ms] ease-in-out">
+            A place to let go.
+            <br>
+            No one has to know.
+          </h1>
+          <p class="text-sm sm:text-base md:text-lg mb-12 max-w-xl leading-relaxed scroll-reveal opacity-0 translate-y-6 transition-all duration-[1200ms] ease-in-out delay-[150ms] text-gray-400 font-normal sm:font-light">
+            Anonymous. No accounts tied to your identity. No replies unless you
+            want them. Just release.
+          </p>
+          <button class="inline-flex items-center justify-center px-8 py-3.5 rounded-sm bg-[#c79a5e]/[0.04] text-[#c79a5e] border border-[#c79a5e]/20 hover:bg-[#c79a5e]/[0.08] hover:border-[#c79a5e]/40 transition-all duration-500 font-medium text-sm tracking-wide scroll-reveal opacity-0 translate-y-6 transition-all duration-[1200ms] ease-in-out delay-[300ms]">
+            Let it out
+          </button>
+        </div>
+      </section>
+
+      <!-- 2. "How it works" Grid -->
+      <section class="py-24 sm:py-32 px-6 max-w-6xl mx-auto">
+        <h2 class="sr-only">How it works</h2>
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4 sm:gap-6">
+          <!-- Card 1 -->
+          <div class="bg-white/[0.015] border border-white/[0.03] p-8 rounded-sm hover:bg-white/[0.025] hover:border-white/[0.06] transition-all duration-700 scroll-reveal opacity-0 translate-y-6 transition-all duration-[1200ms] ease-in-out">
+            <iconify-icon icon="solar:archive-linear" class="text-[#c79a5e]/90 text-2xl mb-6 block" style="stroke-width: 1.5;"></iconify-icon>
+            <h3 class="font-['Playfair_Display',serif] text-lg text-gray-200 tracking-tight font-medium mb-3">
+              Void Post
+            </h3>
+            <p class="text-xs sm:text-sm leading-relaxed text-gray-400 font-normal">
+              Write it. Send it. It disappears forever.
+            </p>
+          </div>
+
+          <!-- Card 2 -->
+          <div class="bg-white/[0.015] border border-white/[0.03] p-8 rounded-sm hover:bg-white/[0.025] hover:border-white/[0.06] transition-all duration-700 scroll-reveal opacity-0 translate-y-6 transition-all duration-[1200ms] ease-in-out delay-[100ms]">
+            <iconify-icon icon="solar:flame-linear" class="text-[#c79a5e]/90 text-2xl mb-6 block" style="stroke-width: 1.5;"></iconify-icon>
+            <h3 class="font-['Playfair_Display',serif] text-lg text-gray-200 tracking-tight font-medium mb-3">
+              Timed Burn
+            </h3>
+            <p class="text-xs sm:text-sm leading-relaxed text-gray-400 font-normal">
+              Your words stay for 24 hours, then dissolve.
+            </p>
+          </div>
+
+          <!-- Card 3 -->
+          <div class="bg-white/[0.015] border border-white/[0.03] p-8 rounded-sm hover:bg-white/[0.025] hover:border-white/[0.06] transition-all duration-700 scroll-reveal opacity-0 translate-y-6 duration-[1200ms] ease-in-out delay-[200ms] md:col-span-2 lg:col-span-1">
+            <iconify-icon icon="solar:letter-linear" class="text-[#c79a5e]/90 text-2xl mb-6 block" style="stroke-width: 1.5;"></iconify-icon>
+            <h3 class="font-['Playfair_Display',serif] text-lg text-gray-200 tracking-tight font-medium mb-3">
+              Letter to No One
+            </h3>
+            <p class="text-xs sm:text-sm leading-relaxed text-gray-400 font-normal">
+              Write to someone who'll never read it. That's the point.
+            </p>
+          </div>
+
+          <!-- Card 4 -->
+          <div class="bg-white/[0.015] border border-white/[0.03] p-8 rounded-sm hover:bg-white/[0.025] hover:border-white/[0.06] transition-all duration-700 scroll-reveal opacity-0 translate-y-6 transition-all duration-[1200ms] ease-in-out md:col-span-2 lg:col-span-1 lg:delay-[0ms]">
+            <iconify-icon icon="solar:soundwave-linear" class="text-[#c79a5e]/90 text-2xl mb-6 block" style="stroke-width: 1.5;"></iconify-icon>
+            <h3 class="font-['Playfair_Display',serif] text-lg text-gray-200 tracking-tight font-medium mb-3">
+              Echo Wall
+            </h3>
+            <p class="text-xs sm:text-sm leading-relaxed text-gray-400 font-normal">
+              Others can silently acknowledge what you wrote — no comments, no
+              judgment, just a quiet signal you were seen.
+            </p>
+          </div>
+
+          <!-- Card 5 -->
+          <div class="bg-white/[0.015] border border-white/[0.03] p-8 rounded-sm hover:bg-white/[0.025] hover:border-white/[0.06] transition-all duration-700 scroll-reveal opacity-0 translate-y-6 transition-all duration-[1200ms] ease-in-out md:col-span-2 lg:col-span-2 lg:delay-[100ms]">
+            <iconify-icon icon="solar:microphone-2-linear" class="text-[#c79a5e]/90 text-2xl mb-6 block" style="stroke-width: 1.5;"></iconify-icon>
+            <h3 class="font-['Playfair_Display',serif] text-lg text-gray-200 tracking-tight font-medium mb-3">
+              Voice Drop
+            </h3>
+            <p class="text-xs sm:text-sm leading-relaxed text-gray-400 font-normal">
+              Speak it instead of typing it. Let the air carry it. Gone forever
+              after it plays once.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- 3. Trust Statement -->
+      <section class="py-24 sm:py-32 px-6 flex justify-center items-center">
+        <div class="max-w-2xl w-full text-center scroll-reveal opacity-0 translate-y-6 transition-all duration-[1200ms] ease-in-out">
+          <blockquote class="font-['Playfair_Display',serif] italic text-xl sm:text-2xl md:text-3xl text-gray-300 font-light leading-relaxed tracking-tight">
+            "You don't have to trust a person here.
+            <br class="hidden sm:block">
+            You just have to be honest for a minute."
+          </blockquote>
+        </div>
+      </section>
+
+      <!-- 4. About Teaser -->
+      <section class="pt-16 pb-32 px-6">
+        <div class="max-w-xl mx-auto text-center border-t border-white/[0.03] pt-20 scroll-reveal opacity-0 translate-y-6 transition-all duration-[1200ms] ease-in-out">
+          <p class="text-sm md:text-base leading-relaxed mb-8 text-gray-400 font-normal md:font-light">
+            Behind the void is a quiet belief that none of us are meant to carry
+            everything alone. There is a reason this space exists.
+          </p>
+          <a href="/about" class="inline-flex items-center gap-2 text-xs font-medium text-gray-400 hover:text-[#c79a5e] transition-colors duration-500 border-b border-white/10 hover:border-[#c79a5e]/40 pb-1">
+            Read my story
+            <iconify-icon icon="solar:arrow-right-linear" class="text-base" style="stroke-width: 1.5;"></iconify-icon>
+          </a>
+        </div>
+      </section>
+    </main>
+
+    <!-- 5. Footer -->
+    <footer class="relative z-10 border-t border-white/[0.03] py-12 px-6 bg-[#0a0b0e]/80 backdrop-blur-sm">
+      <div class="max-w-6xl mx-auto flex flex-col md:flex-row justify-between items-center gap-8 scroll-reveal opacity-0 translate-y-4 transition-all duration-[1000ms] ease-in-out">
+        <div class="font-['Playfair_Display',serif] text-gray-300 tracking-tighter text-sm font-normal">
+          isolating.ai
+        </div>
+
+        <nav class="flex gap-8 text-xs text-gray-400 font-normal">
+          <a href="/about" class="hover:text-gray-300 transition-colors duration-300">
+            About
+          </a>
+          <a href="/privacy" class="hover:text-gray-300 transition-colors duration-300">
+            Privacy
+          </a>
+          <a href="/terms" class="hover:text-gray-300 transition-colors duration-300">
+            Terms
+          </a>
+        </nav>
+
+        <div class="text-xs text-gray-400 font-normal">© A quiet space.</div>
+      </div>
+    </footer>
+
+    <!-- Intersection Observer for Scroll Animations -->
+    <script>
+      document.addEventListener("DOMContentLoaded", () => {
+          const observerOptions = {
+              root: null,
+              rootMargin: '0px',
+              threshold: 0.15
+          };
+
+          const observer = new IntersectionObserver((entries, observer) => {
+              entries.forEach(entry => {
+                  if (entry.isIntersecting) {
+                      entry.target.classList.remove('opacity-0', 'translate-y-6', 'translate-y-4');
+                      entry.target.classList.add('opacity-100', 'translate-y-0');
+                      observer.unobserve(entry.target);
+                  }
+              });
+          }, observerOptions);
+
+          document.querySelectorAll('.scroll-reveal').forEach((element) => {
+              observer.observe(element);
+          });
+      });
+    </script>
+  
+</body></html>
